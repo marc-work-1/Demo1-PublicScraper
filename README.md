@@ -4,7 +4,7 @@ This project is a scraper demonstration that saves **50 quotes** from [Quotes to
 
 ## 🚀 Fast Installation
 ```bash
-git clone <repo-url>
+git clone https://github.com/marc-work-1/Demo1-PublicScraper
 cd demo1-scraper
 pip install -r requirements.txt
 ```
